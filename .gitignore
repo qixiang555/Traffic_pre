@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+*.egg
+dist/
+build/
+
+# Virtual environment
+venv/
+.venv/
+traffic-platform/backend/venv/
+
+# Environment variables
+.env
+*.env
+
+# Node
+node_modules/
+package-lock.json
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Django
+*.sqlite3
+db.sqlite3
+media/
+
+# ML models (too large for git)
+traffic-platform/backend/ml_models/saved/*.pt
+
+# Claude Code
+.claude/
+
+# Datasets raw files
+traffic-platform/datasets/*_raw.csv
+
+# Byte-compiled
+*.pyc
+*.pyo
